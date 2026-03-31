@@ -2,7 +2,7 @@
 
 > Let your new session inherit memories from past lives.
 
-A CodeBuddy / OpenClaw skill that loads conversation history from a previous session into your current one. Useful for resuming interrupted work or importing context across sessions.
+An AI agent skill that loads conversation history from a previous session into your current one. Useful for resuming interrupted work or importing context across sessions.
 
 ## Features
 
@@ -37,7 +37,7 @@ clawhub install ai-rebirth
 
 ## How It Works
 
-CodeBuddy stores session data as JSONL files under `~/.codebuddy/projects/<project-name>/`. Each line is a JSON record with a `type` field (`message`, `function_call`, `topic`, etc.).
+Session data is stored as JSONL files under `~/.codebuddy/projects/<project-name>/` (the default session storage path). Each line is a JSON record with a `type` field (`message`, `function_call`, `topic`, etc.).
 
 This tool:
 1. Locates session JSONL files by UUID or project path

@@ -1,6 +1,6 @@
 ---
 name: ai-rebirth
-description: "AI Rebirth - Load conversation history from a previous CodeBuddy session into the current session. Use when the user wants to resume, reference, or continue a previous session's work. Supports session ID lookup, project-based listing, summary and full output modes."
+description: "AI Rebirth - Load conversation history from a previous AI agent session into the current session. Use when the user wants to resume, reference, or continue a previous session's work. Supports session ID lookup, project-based listing, summary and full output modes."
 description_zh: "AI 重生 - 加载历史 Session 对话，延续前世记忆"
 description_en: "AI Rebirth - Load previous session history into current session"
 version: 1.0.0
@@ -9,13 +9,13 @@ allowed-tools: Read,Bash,Grep
 
 # AI Rebirth
 
-AI 重生 - 让新的 session 继承前世的记忆。加载并展示之前 CodeBuddy session 的对话历史，用于恢复中断的工作或导入其他 session 的上下文。
+AI 重生 - 让新的 session 继承前世的记忆。加载并展示之前 AI agent session 的对话历史，用于恢复中断的工作或导入其他 session 的上下文。
 
 ## Core Script
 
 `scripts/load_session.py`
 
-After installing, copy `scripts/load_session.py` to `~/.codebuddy/bin/load_session.py` for easy access.
+After installing, copy `scripts/load_session.py` to a convenient location (e.g. `~/bin/load_session.py`) for easy access.
 
 ## Usage
 

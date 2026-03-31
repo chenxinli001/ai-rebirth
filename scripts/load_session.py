@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-load_session.py - AI Rebirth: Load conversation history from a previous CodeBuddy session.
+load_session.py - AI Rebirth: Load conversation history from a previous AI agent session.
 
 Usage:
   python3 load_session.py                          # List sessions for current project
@@ -201,7 +201,7 @@ def generate_tail(messages, n):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="AI Rebirth - Load CodeBuddy session history")
+    parser = argparse.ArgumentParser(description="AI Rebirth - Load AI agent session history")
     parser.add_argument("--id", help="Session UUID to load")
     parser.add_argument("--project", help="Project path to list sessions for")
     parser.add_argument("--mode", default="summary", help="Output mode: summary, full, or tail N")
